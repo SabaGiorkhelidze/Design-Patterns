@@ -8,15 +8,19 @@ namespace DesignPatterns.SOLID.Liskov_Substitution
 {
     public class Rectangle
     {
-        public int width, height;
-        static public int Area(Rectangle r) => r.width * r.height;
+        public virtual int Width { get; set; }
+        public virtual int Height { get; set; }
+
+        public Rectangle() { }
+
         public Rectangle(int width, int height)
         {
-            this.width = width;
-            this.height = height;
+            Width = width;
+            Height = height;
         }
 
+        public int Area => Width * Height;
 
-
+        public override string ToString() => $"{nameof(Width)}: {Width}, {nameof(Height)}: {Height}";
     }
 }
