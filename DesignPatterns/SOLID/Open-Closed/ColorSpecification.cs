@@ -1,4 +1,5 @@
-﻿
+﻿using DesignPatterns.SOLID.Open_Closed.Interfaces;
+
 namespace DesignPatterns.SOLID.Open_Closed
 {
     public class ColorSpecification : ISpecification<Product>
