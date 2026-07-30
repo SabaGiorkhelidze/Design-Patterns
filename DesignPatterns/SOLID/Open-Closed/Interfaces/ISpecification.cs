@@ -1,6 +1,8 @@
-﻿namespace DesignPatterns.SOLID.Open_Closed.Interfaces;
-public interface ISpecification<T>
+﻿namespace DesignPatterns.SOLID.Open_Closed.Interfaces
 {
-    bool isSatisfied(T t);
-}
+    public interface ISpecification<T>
+    {
+        bool isSatisfied(T t);
+    }
 
+}

@@ -1,15 +1,17 @@
 ﻿
-namespace DesignPatterns.SOLID.Open_Closed;
-public class ColorSpecification : ISpecification<Product>
+namespace DesignPatterns.SOLID.Open_Closed
 {
-    private Color color;
-    public ColorSpecification(Color color)
+    public class ColorSpecification : ISpecification<Product>
     {
-        this.color = color;
-    }
+        private Color color;
+        public ColorSpecification(Color color)
+        {
+            this.color = color;
+        }
 
-    public bool isSatisfied(Product p)
-    {
-        return p.color == color;
+        public bool isSatisfied(Product p)
+        {
+            return p.color == color;
+        }
     }
 }

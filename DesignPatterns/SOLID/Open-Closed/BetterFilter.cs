@@ -1,13 +1,15 @@
 ﻿using System.Collections.Generic;
 
-namespace DesignPatterns.SOLID.Open_Closed;
-public class BetterFilter : IFilter<Product>
+namespace DesignPatterns.SOLID.Open_Closed
 {
-    public IEnumerable<Product> filter(IEnumerable<Product> items, ISpecification<Product> spec)
+    public class BetterFilter : IFilter<Product>
     {
-        foreach(var item in items)
+        public IEnumerable<Product> filter(IEnumerable<Product> items, ISpecification<Product> spec)
         {
-            if (spec.isSatisfied(item)) yield return item;
+            foreach(var item in items)
+            {
+                if (spec.isSatisfied(item)) yield return item;
+            }
         }
     }
 }

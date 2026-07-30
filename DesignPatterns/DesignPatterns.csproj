@@ -43,6 +43,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="SOLID\Liskov Substitution\Rectangle.cs" />
     <Compile Include="SOLID\Open-Closed\BetterFilter.cs" />
     <Compile Include="SOLID\Open-Closed\ColorSpecification.cs" />
     <Compile Include="SOLID\Open-Closed\Interfaces\IFilter.cs" />
